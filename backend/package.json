@@ -1,0 +1,28 @@
+
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
+  },
+  "author": "Waliro",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^6.3.0",
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.0",
+    "mysql2": "^3.9.1",
+    "nodemailer": "^6.9.10",
+    "nodemon": "^3.1.0",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "prisma": "^6.3.0"
+  }
+}
